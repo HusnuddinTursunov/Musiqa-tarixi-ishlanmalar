@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>17-MAVZU. ÖRTA OSIYONING QADIMIY MUSIQA MADANIYATI. ILK ÖRTA ASRLAR SAN’ATI – Musiqa tarixi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cinzel+Decorative:wght@700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --perg:#efe2c4;--perg2:#f6ecd5;--card:#fbf4e3;--ink:#2b1d10;--muted:#6a5538;--line:#c9ad78;
+  --wine:#6e1f25;--wine2:#8f2c33;--gold:#b08a3e;--gold2:#e2c271;--walnut:#2a170d;--sepia:#7a5a34;
+  --serif:"EB Garamond","Crimson Text",Georgia,serif;--cap:"Cinzel","EB Garamond",serif
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:19px/1.62 var(--serif);
+  background:
+   radial-gradient(ellipse at 20% 0%,rgba(255,248,230,.75),transparent 55%),
+   radial-gradient(ellipse at 100% 100%,rgba(140,100,50,.22),transparent 60%),
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .32 0 0 0 0 .15 0 0 0 .10 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),
+   var(--perg)}
+a{color:var(--wine)}
+/* ---------- Sarlavha ---------- */
+header.top{position:relative;color:#f3e4bf;padding:26px 18px 0;overflow:hidden;
+  border-bottom:6px double var(--gold)}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;
+  background:repeating-linear-gradient(90deg,var(--gold) 0 2px,transparent 2px 14px);opacity:.45}
+.top .wrap{max-width:1140px;margin:auto;position:relative;text-align:center}
+.kitob{font:500 13px var(--cap);letter-spacing:.22em;text-transform:uppercase;color:var(--gold2)}
+.orn{display:block;margin:8px auto;width:260px;height:18px;opacity:.9}
+.top h1{font-family:"Cinzel Decorative",var(--cap);font-weight:700;font-size:clamp(25px,4.2vw,46px);line-height:1.15;margin:.1em 0 .2em;
+  background:linear-gradient(180deg,#f8e7b4,#d4a94f 60%,#a9792a);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 2px 0 rgba(0,0,0,.25)}
+.top .num{display:inline-block;border:1px solid var(--gold2);color:var(--gold2);font:700 15px var(--cap);letter-spacing:.15em;padding:3px 16px;border-radius:2px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:4px;row-gap:4px;margin-top:18px;justify-content:center}
+nav.tabs::-webkit-scrollbar{display:none}
+nav.tabs button{flex:0 0 auto;border:1px solid rgba(226,194,113,.35);border-bottom:0;background:color-mix(in srgb,var(--wine) 62%,transparent);color:#f1dfb5;font:500 14px var(--cap);letter-spacing:.04em;padding:10px 13px 9px;border-radius:6px 6px 0 0;cursor:pointer}
+nav.tabs button:hover{background:color-mix(in srgb,var(--wine2) 85%,transparent)}
+nav.tabs button.on{background:var(--perg2);color:var(--wine);border-color:var(--gold)}
+@media (max-width:900px){nav.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-content:flex-start}}
+main{max-width:1140px;margin:auto;padding:26px 16px 60px}
+section.panel{display:none}section.panel.on{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+/* ---------- Sarlavhalar va bezaklar ---------- */
+h2{font:700 30px var(--cap);color:var(--wine);text-align:center;margin:.2em 0 .1em;letter-spacing:.04em}
+h2::after{content:"";display:block;width:240px;height:22px;margin:4px auto 18px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 22'%3E%3Cg fill='none' stroke='%23b08a3e' stroke-width='1.4'%3E%3Cpath d='M4 11h80M156 11h80'/%3E%3Cpath d='M84 11c10-10 22-10 26 0c4 10 16 10 26 0c-10 10-22 10-26 0c-4-10-16-10-26 0'/%3E%3Ccircle cx='120' cy='11' r='3' fill='%23b08a3e'/%3E%3Ccircle cx='4' cy='11' r='2' fill='%23b08a3e'/%3E%3Ccircle cx='236' cy='11' r='2' fill='%23b08a3e'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
+h3.sub{font:700 22px var(--cap);margin:1.6em 0 .6em;color:var(--sepia);letter-spacing:.05em;display:flex;align-items:center;gap:12px}
+h3.sub::before,h3.sub::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+h3.sub::after{background:linear-gradient(90deg,var(--gold),transparent)}
+.card,.bezak{position:relative;background:var(--card);border:1px solid var(--line);outline:3px double var(--line);outline-offset:-9px;border-radius:3px;padding:24px 28px;box-shadow:0 2px 10px rgba(80,50,20,.12)}
+.card::before,.bezak::before{content:"❦";position:absolute;top:-2px;left:50%;transform:translate(-50%,-50%);background:var(--perg);color:var(--gold);padding:0 10px;font-size:20px;line-height:1}
+.reja ol{margin:.2em 0;padding-left:1.4em}.reja li::marker{color:var(--wine);font-weight:700}
+details.bolim{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--wine);margin:12px 0;box-shadow:0 1px 6px rgba(80,50,20,.08)}
+details.bolim summary{cursor:pointer;padding:14px 20px;font:600 18px var(--cap);color:var(--wine);list-style:none;letter-spacing:.02em}
+details.bolim summary::-webkit-details-marker{display:none}
+details.bolim summary::before{content:"✠";color:var(--gold);margin-right:12px;display:inline-block;transition:transform .3s}
+details.bolim[open] summary::before{transform:rotate(45deg)}
+.bolim-body{padding:4px 26px 16px;border-top:1px dashed var(--line);text-align:justify;hyphens:auto}
+.bolim-body p:first-child::first-letter{float:left;font:700 3.1em/0.9 "Cinzel Decorative",var(--cap);color:var(--wine);padding:6px 8px 0 0}
+/* ---------- Davr manzarasi ---------- */
+.galereya{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px}
+figure.davr{margin:0;background:#fbf3df;padding:12px 12px 14px;border:1px solid var(--line);box-shadow:0 6px 16px rgba(60,35,10,.2);transform:rotate(var(--r,0deg));transition:transform .3s}
+figure.davr:hover{transform:rotate(0) scale(1.015)}
+figure.davr img{width:100%;display:block;cursor:zoom-in}
+figure.davr figcaption{font-size:16px;margin-top:10px;line-height:1.45}
+figure.davr b{display:block;font:700 15px var(--cap);color:var(--wine);letter-spacing:.04em}
+figure.davr i{color:var(--muted);font-size:14px}
+.lightbox{position:fixed;inset:0;background:rgba(20,10,4,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
+.lightbox.on{display:flex}.lightbox img{max-width:96vw;max-height:90vh;box-shadow:0 0 40px rgba(0,0,0,.6)}
+/* ---------- Sxemalar ---------- */
+.sxema{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.sx-col{background:var(--card);border:1px solid var(--line);border-top:6px double var(--gold);padding:16px;text-align:center}
+.sx-h{font:700 14px var(--cap);color:var(--wine);letter-spacing:.12em}.sx-t{font:700 21px var(--serif);margin:4px 0}.sx-d{color:var(--muted);font-size:16px;margin-top:6px}
+.dacapo{display:flex;gap:10px;max-width:640px;margin:auto}
+.dc{flex:1;text-align:center;padding:16px 6px;font:700 34px "Cinzel Decorative",var(--cap);color:#f5e6c2;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-6px}
+.dc small{display:block;font:500 14px var(--serif);opacity:.95}
+.dc.a{background:var(--walnut)}.dc.b{background:var(--wine)}.dc.a2{background:#4a3220}
+/* ---------- Kompozitor ---------- */
+.komp{display:grid;grid-template-columns:230px 1fr;gap:22px 30px;margin-bottom:22px}
+.komp.nofoto{grid-template-columns:1fr}
+.ramka{width:210px;height:270px;margin:auto;border-radius:50%/50%;padding:12px;position:relative;
+  background:conic-gradient(from 20deg,#8a6420,#f1d68a,#9a7226,#e9c873,#7d5a1c,#f1d68a,#8a6420);
+  box-shadow:0 8px 18px rgba(40,20,5,.45),inset 0 0 0 2px #5c3f10}
+.ramka .portret{width:100%;height:100%;border-radius:50%/50%;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(ellipse at 50% 35%,#e9d9b4,#b99a63);box-shadow:inset 0 0 0 3px #5c3f10,inset 0 0 22px rgba(40,20,5,.55)}
+.ramka .portret img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.18) contrast(1.04)}
+.mono{font:700 52px "Cinzel Decorative",var(--cap);color:#6e5426}
+.lavha{margin:12px auto 0;width:200px;text-align:center;background:linear-gradient(#e9c873,#b08a3e);color:#3a250c;font:700 13px var(--cap);letter-spacing:.1em;padding:5px 6px;border:1px solid #6e4f17}
+.komp h3{font:700 32px var(--cap);margin:0;color:var(--wine)}
+.yillar{color:var(--sepia);font-style:italic;font-size:20px;margin-bottom:12px}
+.timeline{grid-column:1/-1}
+.timeline h4,.komp h4{font:700 16px var(--cap);color:var(--sepia);letter-spacing:.08em;margin:14px 0 8px}
+.timeline ol{list-style:none;margin:0;padding:0 0 0 16px;border-left:2px solid var(--gold)}
+.timeline li{position:relative;padding:6px 0 6px 16px;display:flex;gap:14px}
+.timeline li::before{content:"◆";position:absolute;left:-25px;top:7px;color:var(--wine);font-size:15px;background:var(--card);line-height:1.2}
+.yr{flex:0 0 98px;font:700 17px var(--cap);color:var(--wine)}
+ul.fakt li{margin:4px 0}ul.fakt li::marker{content:"❧ ";color:var(--gold)}
+/* ---------- Asarlar ---------- */
+.filtr{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0 20px}
+.f{border:1px solid var(--gold);background:var(--card);padding:6px 16px;font:500 14px var(--cap);cursor:pointer;color:var(--ink);letter-spacing:.04em}
+.f.on{background:var(--wine);color:#f6e7c4;border-color:var(--wine)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.asar{background:var(--card);border:1px solid var(--line);outline:1px solid var(--line);outline-offset:-6px;padding:20px 22px;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(80,50,20,.1)}
+.asar.ctx{background:#f4ead2;border-style:dashed}
+.asar-top{display:flex;gap:14px;align-items:flex-start}
+.raq{flex:0 0 42px;height:42px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#b23a43,#6e1f25 70%);color:#f6e2b0;font:700 17px var(--cap);display:flex;align-items:center;justify-content:center;box-shadow:0 2px 4px rgba(0,0,0,.35),inset 0 0 0 2px rgba(0,0,0,.15)}
+.asar h3{font:600 20px/1.3 var(--serif);margin:2px 0;color:var(--walnut)}
+.asl{font-style:italic;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px}
+.chip{border:1px solid var(--line);padding:1px 10px;font-size:14px;background:#f3e6c8}
+.chip.j{color:var(--wine);border-color:#c79a9a;background:#f6e3dc}.chip.nt{background:var(--walnut);color:var(--gold2);border-color:var(--walnut)}
+.asar h4{margin:12px 0 4px;font:700 13px var(--cap);letter-spacing:.12em;color:var(--gold)}
+.asar ul{margin:0 0 14px;padding-left:1.2em;font-size:17px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;font:600 15px var(--serif);text-decoration:none;border:1px solid #4a1418;background:linear-gradient(#8f2c33,#6e1f25);color:#f8e8c4;cursor:pointer;border-radius:3px;box-shadow:inset 0 1px 0 rgba(255,255,255,.15)}
+.btn:hover{filter:brightness(1.12)}
+.btn.yt{background:linear-gradient(#c4302b,#951f1b);border-color:#6d1512}
+.btn.oltin{background:linear-gradient(#f0d48a,#b08a3e);color:#2f1e08;border-color:#7d5f22}
+.btn.ghost{background:transparent;color:var(--wine);border-color:var(--wine)}
+.asar.wide{grid-column:1/-1}
+.nota-blok{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px}
+.abc-box{margin-top:10px;background:#fffaf0;border:1px solid var(--line);padding:10px}
+.manba{font-size:14.5px;color:var(--muted);font-style:italic;margin-top:8px}
+/* ---------- MP3 pleyer ---------- */
+.pleyer{display:flex;align-items:center;gap:10px;background:linear-gradient(#3a2414,#22130a);border:1px solid var(--gold);padding:8px 12px;color:#f1dfb5;margin-top:10px;border-radius:3px}
+.pleyer .pb{width:40px;height:40px;border-radius:50%;border:1px solid #7d5f22;background:radial-gradient(circle at 35% 30%,#f6dc95,#b08a3e 70%);color:#2a170d;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:0 0 40px}
+.pleyer .pb:disabled{opacity:.45;cursor:default}
+.pleyer .yol{flex:1;height:8px;background:rgba(255,255,255,.15);border-radius:4px;cursor:pointer;position:relative;min-width:60px}
+.pleyer .yol i{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#b08a3e,#f1d68a);border-radius:4px}
+.pleyer .vaqt{font:500 14px var(--cap);min-width:92px;text-align:right}
+.pleyer .nomi{font:600 12px var(--cap);letter-spacing:.1em;color:var(--gold2)}
+.audio-list{display:grid;gap:16px}
+.audio-row{background:var(--card);border:1px solid var(--line);padding:16px 20px}
+.audio-row h3{margin:0;font:600 19px var(--serif)}
+.audio-row .links{margin-top:10px}
+/* ---------- Kartochka, test ---------- */
+.flips{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.flip{position:relative;min-height:150px;border:0;padding:0;background:none;cursor:pointer;perspective:900px;font:inherit;text-align:left}
+.flip span{position:absolute;inset:0;padding:18px;display:flex;align-items:center;backface-visibility:hidden;transition:transform .6s}
+.fr{background:linear-gradient(160deg,#3a2414,#22130a);color:var(--gold2);font:700 21px var(--cap);justify-content:center;text-align:center;border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-7px}
+.bk{background:var(--card);border:1px solid var(--line);transform:rotateY(180deg);font-size:17px}
+.flip.on .fr{transform:rotateY(180deg)}.flip.on .bk{transform:rotateY(0)}
+.q{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);padding:14px 20px;margin:12px 0}
+.q p{font-weight:600;margin:0 0 8px}
+.q label{display:block;padding:6px 10px;cursor:pointer;margin:3px 0;border:1px solid transparent}
+.q label:hover{background:#f1e4c5}
+.q label.ok{background:#e2eed8;border-color:#6d9455}.q label.no{background:#f3dcd6;border-color:#b3594f}
+.natija{font:700 24px var(--cap);color:var(--wine);margin-top:14px}
+.muallif{display:grid;grid-template-columns:220px 1fr;gap:26px;align-items:start}
+footer{max-width:1140px;margin:auto;padding:20px 16px 40px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.note{font-size:16px;color:var(--muted);font-style:italic;text-align:center;max-width:820px;margin:0 auto 14px}
+.kolofon{text-align:center;font:500 13px var(--cap);letter-spacing:.18em;color:var(--sepia);padding-bottom:30px}
+
+/* ---------- Davr mavzulari (dizayn) ---------- */
+header.top{background:linear-gradient(180deg,var(--h1c),var(--h2c)),var(--hpat,none),var(--hbg) center/cover}
+body{--h1c:rgba(42,23,13,.93);--h2c:rgba(60,28,18,.96);--hbg:url(img/davr/teatr.svg)}
+.tema-klassik{--perg:#f1ece0;--card:#fbf8f1;--wine:#2c4a6e;--wine2:#3d6190;--walnut:#1c2a3c;--sepia:#4d5f78;--line:#bfc6cf;--gold:#a8925a;--h1c:rgba(24,38,58,.92);--h2c:rgba(34,52,78,.95);--hbg:url(img/davr/salon.svg)}
+.tema-romantik{--perg:#efe4d6;--card:#faf3ea;--wine:#5a2148;--wine2:#7a2f62;--walnut:#24121f;--sepia:#6b4a5e;--line:#c8aab8;--h1c:rgba(36,14,32,.92);--h2c:rgba(58,22,48,.95);--hbg:url(img/davr/manzara.svg)}
+.tema-impress{--perg:#eef0ea;--card:#f9faf6;--wine:#2b5d70;--wine2:#3c7c94;--walnut:#163440;--sepia:#4f6e74;--line:#b8c9c8;--gold:#b49b5e;--h1c:rgba(20,52,64,.88);--h2c:rgba(40,80,96,.92);--hbg:url(img/davr/dengiz.svg)}
+.tema-rus{--perg:#f1e4cc;--card:#fbf3e2;--wine:#8e1b1b;--wine2:#b02a2a;--walnut:#2a0d0d;--sepia:#7a3a22;--line:#d0a97a;--h1c:rgba(48,10,10,.92);--h2c:rgba(84,18,18,.95);--hbg:url(img/davr/kreml.svg);--hpat:url(img/davr/naqsh-rus.svg)}
+.tema-rus20{--perg:#ece8ef;--card:#f8f6fa;--wine:#3e2e66;--wine2:#56418a;--walnut:#1a1430;--sepia:#5a4d72;--line:#beb4cf;--h1c:rgba(26,20,48,.92);--h2c:rgba(46,34,80,.95);--hbg:url(img/davr/qongiroq.svg)}
+.tema-qadimiy{--perg:#ecdcbc;--card:#f7ecd4;--wine:#8a4520;--wine2:#a8582c;--walnut:#3a2112;--sepia:#7a5230;--line:#cfae80;--h1c:rgba(58,30,14,.9);--h2c:rgba(90,46,20,.94);--hbg:url(img/davr/petroglif.svg)}
+.tema-sharq{--perg:#f1e9d4;--card:#fbf6e8;--wine:#1d4a86;--wine2:#2b62ad;--walnut:#0e2242;--sepia:#3b5a7d;--line:#c8b78a;--h1c:rgba(12,30,64,.9);--h2c:rgba(20,48,96,.94);--hbg:url(img/davr/registon.svg);--hpat:url(img/davr/girih.svg)}
+.tema-jadid{--perg:#efe7d2;--card:#faf5e6;--wine:#3f5326;--wine2:#55703a;--walnut:#1f2a12;--sepia:#5d6640;--line:#c5b98e;--h1c:rgba(30,40,18,.92);--h2c:rgba(48,62,28,.95);--hbg:url(img/davr/jadid.svg);--hpat:url(img/davr/girih.svg)}
+.tema-uzsovet{--perg:#eae9e2;--card:#f8f8f3;--wine:#12636e;--wine2:#1a8290;--walnut:#0b2e34;--sepia:#3f6468;--line:#b2c6c2;--gold:#b8974a;--h1c:rgba(10,44,50,.9);--h2c:rgba(16,70,80,.94);--hbg:url(img/davr/teatr-uz.svg);--hpat:url(img/davr/girih.svg)}
+.tema-mustaqil{--perg:#eef0ee;--card:#fafbfa;--wine:#0d6f80;--wine2:#13909f;--walnut:#082f38;--sepia:#3a6670;--line:#b0cbcc;--gold:#c09a40;--h1c:rgba(6,48,58,.88);--h2c:rgba(10,90,104,.92);--hbg:url(img/davr/konsert.svg);--hpat:url(img/davr/girih.svg)}
+/* ---------- Video zal ---------- */
+.videolar{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+a.video{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);box-shadow:0 3px 10px rgba(60,35,10,.14);transition:transform .2s}
+a.video:hover{transform:translateY(-3px)}
+.ekran{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,var(--walnut),var(--wine));display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ekran::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 10px,transparent 10px 22px) top/100% 12px no-repeat,repeating-linear-gradient(90deg,rgba(0,0,0,.35) 0 10px,transparent 10px 22px) bottom/100% 12px no-repeat}
+.ekran .play{width:68px;height:48px;border-radius:12px;background:#c4302b;display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;box-shadow:0 4px 12px rgba(0,0,0,.4)}
+.ekran .tur{position:absolute;left:10px;bottom:16px;background:rgba(0,0,0,.55);color:var(--gold2);font:600 12px var(--cap);letter-spacing:.1em;padding:3px 8px}
+.ekran .belgi{position:absolute;right:14px;top:18px;font:700 44px "Cinzel Decorative",var(--cap);color:rgba(255,255,255,.12)}
+a.video .vt{padding:12px 16px 14px}a.video h3{margin:0 0 4px;font:600 18px var(--serif);color:var(--walnut)}a.video p{margin:0;font-size:15px;color:var(--muted)}
+@media (max-width:640px){body{font-size:18px}.komp,.muallif{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.yr{flex-basis:72px}.card,.bezak{padding:20px 18px}.pleyer .vaqt{min-width:70px;font-size:12px}}
+</style>
+</head>
+<body class="tema-qadimiy" style="--hbg:url(img/davr/frizi.svg)">
+<header class="top"><div class="wrap">
+  <div class="kitob">M.E.Ismoilova · Musiqa tarixi · Interaktiv işlanma</div>
+  <svg class="orn" viewBox="0 0 260 18"><g fill="none" stroke="#e2c271" stroke-width="1.2"><path d="M2 9h96M162 9h96"/><path d="M98 9c8-8 18-8 22 0c4 8 14 8 22 0M98 9c8 8 18 8 22 0c4-8 14-8 22 0" /></g><circle cx="130" cy="9" r="3" fill="#e2c271"/></svg>
+  <span class="num">17-MAVZU</span>
+  <h1>ÖRTA OSIYONING QADIMIY MUSIQA MADANIYATI. ILK ÖRTA ASRLAR SAN’ATI</h1>
+  <nav class="tabs" id="tabs">
+    <button data-p="mavzu" class="on">Mavzu</button>
+    <button data-p="davr">Davr manzarasi</button>
+    <button data-p="komp">Siymolar</button>
+    <button data-p="asar">Yodgorliklar (12)</button>
+    <button data-p="video">Video zal</button>
+    <button data-p="audio" hidden>Nota va MP3</button>
+    <button data-p="tush">Tuşunçalar</button>
+    <button data-p="test">Test</button>
+    <button data-p="top">Topşiriqlar</button>
+    <button data-p="muallif">Muallif</button>
+  </nav>
+</div></header>
+<main>
+<section class="panel on" id="mavzu">
+  <h2>Mavzu rejasi</h2>
+  <div class="card reja"><ol><li>Antik davr: Xorazm, Söğdiyona, Baqtriya musiqa madaniyati.</li><li>Afrosiyob terrakota haykalçalari va çolğular.</li><li>Kuşon davri musiqa madaniyati. Ayritom frizi.</li><li>IV–VII asrlar musiqa madaniyati. Panjikent va Afrosiyob devoriy rasmlari.</li><li>Buyuk ipak yöli va musiqiy aloqalar.</li><li>Borbad va uning ijodiy merosi.</li></ol></div>
+  
+  <h3 class="sub">Mavzu matni</h3>
+  <details class="bolim"><summary>17.1. Antik davr musiqa madaniyati</summary><div class="bolim-body"><p>Miloddan avvalgi I ming yillikning örtalarida Örta Osiyo hududida Xorazm, Söğdiyona, Baqtriya, Marğiyona kabi qadimiy davlatlar va viloyatlar şakllandi. Miloddan avvalgi IV asrda Iskandar Zulqarnaynning yurişlaridan söng bu hududda yunon-baqtriya davlati vujudga keldi va “şarqiy ellinizm” deb ataluvçi öziga xos madaniyat şakllandi. Unda yunon an’analari mahalliy diniy marosimlar va musiqiy-şe’riy janrlar bilan qorişib ketdi.</p><p>Musiqaşunos T.S.Vizgoning ta’kidlaşiça, ellinistik Yunoniston musiqasi Örta Osiyoga kör-körona taqlid namunasi sifatida kirib kelmagan. Qadimgi Yunonistonda yetakçi çolğu hisoblangan lira Örta Osiyo antik obidalarida deyarli uçramaydi. Aksinça, bu yerda keng tarqalgan tanbursimon va çangsimon (arfasimon) çolğular qadimgi Mesopotamiya va Şumer madaniyatlari bilan boğliq.</p><p>Xorazm vohasidagi Qöyqirilganqal’a va Tuproqqal’a yodgorliklarida topilgan haykalçalar va devoriy rasmlarda turli çolğular tasvirlangan. Tuproqqal’a saroyining (milodning III asri) devoriy rasmlarida burçakli arfa çalayotgan ayol tasviri bor. Arxeolog R.Sadokov özining “Qadimgi Xorazm musiqa madaniyati” (1970) kitobida bu topilmalarni ilk bor atrofliça tadqiq etgan.</p></div></details><details class="bolim"><summary>17.2. Afrosiyob terrakota haykalçalari</summary><div class="bolim-body"><p>Qadimgi Samarqand – Afrosiyob şahar xarobalaridan sozandalar tasvirlangan köplab terrakota (pişirilgan loy) haykalçalar topilgan. Ularning aksariyati miloddan avvalgi I asr – milodiy III asrlarga mansub. Haykalçalarda arfaçi, udçi, nayçi va noğoraçi sozandalar tasvirlangan. Sozandalarning yuz tuzilişi va liboslari Samarqand vohasi an’analariga xos.</p><p>Afrosiyob haykalçalaridagi çolğularning umumiy xususiyatlari:</p><p>Jahonga maşhur olimlar – L.Pikken, G.Farmer, K.Zaks tadqiqotlarida qisqa dastali udsimon çolğuning asl vatani qadimgi Örta Osiyo ekanligi va u milodning I asridan boşlab qöşni mamlakatlarga – Xitoy, Hindiston, Afğonistonga turli nomlar bilan tarqalgani isbotlangan. L.Pikkenning fikriça, xitoyça “pipa” atamasi forsça “barbat” sözining xitoyça talaffuzidir.</p><p>Afrosiyob topilmalari orasida puflama çolğular ham uçraydi: vertikal va gorizontal nay çalayotgan sozandalar haykalçalari, özbek bolalar çolğusi şuvullakni eslatuvçi xum şaklidagi huştak. Gorizontal nay tasvirida pardalar soni zamonaviy naydagi kabi oltita bölgan.</p><ul><li>sozandalarning deyarli barçasi tik turgan holatda tasvirlangan;</li><li>çolğuning kosaxonasi sozandaning öng tomonida, dastasi çap tomonda;</li><li>sozandalarning öng qölida noxun (mediator) yaqqol körinadi;</li><li>aksariyat sozlar tört torli, ayrimlari uç torli.</li></ul></div></details><details class="bolim"><summary>17.3. Kuşon davri musiqa madaniyati</summary><div class="bolim-body"><p>Milodning I–III asrlarida Markaziy Osiyoning janubi, Afğoniston va Şimoliy Hindiston hududida qudratli Kuşon podşoligi mavjud bölgan. Kuşon hukmdori Kanişka davrida (78–123-yillar) bu davlat Rim, Parfiya va Xitoy bilan bir qatorda turgan buyuk saltanatga aylandi. Buddizm davlat dini sifatida keng tarqaldi, savdo-sotiq va madaniy aloqalar rivojlandi.</p><p>Kuşon madaniyati yodgorliklari Termiz atrofida – Ayritom, Qoratepa, Fayoztepa, Xolçayon, Dalvarzintepada topilgan. 1932-yilda Termiz yaqinidagi Ayritom şaharçasidan topilgan buddaviylik ibodatxonasi peştoqidagi oqtoşdan işlangan friz (milodning I–II asrlari) musiqa tarixi uçun ğoyat qimmatli manbadir. Unda bir guruh sozandalar – yaxlit ansambl tasvirlangan: burçakli köp torli arfa, tört torli udsimon çolğu, qöş nay (avlos), noğora va kimvalsimon zarbli çolğu. Bu ansamblda çolğularning barça asosiy guruhlari – torli, puflama va zarbli çolğular mavjud bölib, bu öşa davrdayoq ansambl ijroçiligi yuksak darajada bölganidan dalolat beradi.</p><p>Xolçayon saroyidan topilgan haykallar orasida ud çalayotgan qiz haykali maşhur. Dalvarzintepa va Fayoztepa topilmalari ham kuşon davri musiqiy hayoti haqida qöşimça ma’lumot beradi.</p></div></details><details class="bolim"><summary>17.4. IV–VII asrlar musiqa madaniyati</summary><div class="bolim-body"><p>Ilk örta asrlarda Örta Osiyoda eftaliylar, keyin Turk xoqonligi hukmronlik qildi. Söğd şaharlari – Samarqand, Panjikent, Buxoro gullab-yaşnadi. Bu davr san’atining eng yorqin yodgorliklari – Panjikent va Afrosiyob devoriy rasmlaridir.</p><p>Qadimiy Panjikent uylarining devorlarida turli marosimlar, bazmlar, afsonaviy voqealar tasvirlangan bölib, ularda arfa, ud, nay va boşqa çolğularni çalayotgan sozandalar tasviri uçraydi. Panjikent ossuariylari (suyakdonlari)da marosim sahnalari va motam marosimlarida yiğlovçi ayollar aks ettirilgan.</p><p>Afrosiyobdagi Söğd hukmdori Varxuman saroyi devoriy rasmlari (VII asr) xalqaro elçilarning qabul marosimini tasvirlaydi va öşa davr Samarqandining xalqaro aloqalari haqida muhim ma’lumot beradi.</p><p>Bu davrda Örta Osiyo musiqaçilari Xitoyda katta şuhrat qozongan. Xitoy manbalarida Samarqand, Buxoro, Qaşqar va Çoç (Toşkent) musiqaçilari va raqqosalari haqida ma’lumotlar saqlangan. Xitoy imperatorlari saroyida Örta Osiyo musiqasini ijro etuvçi maxsus orkestrlar bölgan. VIII–IX asrlarda yaşagan xitoy şoiri Bo Szyuyi “Çjeçji raqqosasi” şe’rida Toşkent raqsini madh etgan.</p></div></details><details class="bolim"><summary>17.5. Buyuk ipak yöli va musiqiy aloqalar</summary><div class="bolim-body"><p>Miloddan avvalgi II asrdan boşlab Xitoyni Örta Osiyo orqali Örta Yer dengizi mamlakatlari bilan boğlagan Buyuk ipak yöli faqat savdo yöli emas, balki madaniyatlar tutaşadigan yöl ham edi. U orqali musiqa çolğulari, kuylar, raqslar, musiqaçilar bir mamlakatdan ikkinçisiga ötgan. Örta Osiyo çolğulari – ud, arfa, köndalang nay, surnay, noğora va boşqalar Xitoy, Koreya, Yaponiya musiqa madaniyatiga ta’sir körsatgan. Yaponiyadagi Nara şahridagi Şosoin xazinasida saqlanayotgan VIII asrga oid beş torli biva (ud) çolğusi Örta Osiyo udining qadimiy namunasiga öxşaşligi bilan olimlar e’tiborini tortgan.</p></div></details><details class="bolim"><summary>17.6. Borbad va uning ijodiy merosi</summary><div class="bolim-body"><p>Ilk örta asrlar musiqa madaniyatining eng yorqin namoyandasi – Borbad (taxminan VI asr 80-yillari – VII asr). U Xurosonning Marv şahrida yaşagan, musiqa ilmini şu yerda egallagan. Manbalarga köra, uning asl ismi Falahbod bölgan; “Borbad” taxallusi esa u barbat çolğusining mohir ijroçisi bölgani bilan boğliq bölişi mumkin.</p><p>Borbad Sosoniylar şohi Xusrav II Parviz (590–628) saroyida xizmat qilgan, şohning eng yaqin va hurmatli nadimlaridan biri bölgan. U xonanda, sozanda, bastakor, şoir va nazariyotçi edi. Klassik fors-tojik luğatlarining ma’lumotiga köra, Borbad 360 ta kuy yaratgan (yilning har bir kuni uçun bittadan), şuningdek, 30 ta “lahn” (har oyning kunlari uçun) va 7 ta “xusravoniy” (haftaning har kuni uçun) kuylarini ijod qilgan. A.Firdavsiy va A.Saolibiy Borbadning “Sabzandaroz”, “Paykorgurd”, “Yazdonofarid” nomli asarlarini tilga oladilar.</p><p>Borbad ijodi Örta Osiyo va Yaqin Şarq ustozona mumtoz musiqasining şakllanişida muhim bosqiç böldi. U yaratgan kuy tizimi keyinçalik maqomlar tizimining ilk asoslaridan biri sifatida qaraladi. Borbad haqidagi rivoyatlar Firdavsiy, Nizomiy va boşqa şoirlar asarlarida öz aksini topgan.</p><p>VII–VIII asrlarda Örta Osiyo arab xalifaligi tarkibiga kirdi. Islom dinining tarqalişi musiqa madaniyatiga yangi omillar olib kirdi: musiqa nazariyasi arab tilidagi ilmiy an’ana doirasida rivojlana boşladi, Bağdod, Damaşq kabi markazlarda Örta Osiyodan çiqqan musiqaçi va olimlar faoliyat körsatdi.</p></div></details>
+</section>
+<section class="panel" id="davr">
+  <h2>Davr manzarasi</h2>
+  <p class="note">Gravyura uslubidagi çizmalar – badiiy rekonstruksiya; tarixiy miniatyura va fotosuratlar izohida alohida körsatilgan. Kattalaştiriş uçun rasm ustiga bosing.</p>
+  <div class="galereya"><figure class="davr" style="--r:-0.8deg"><img src="img/davr/borbad-miniatyura-1.jpg" alt="Şoh bazmida barbatçi sozanda" loading="lazy"><figcaption><b>Rasm 1. Şoh bazmida barbatçi sozanda</b>Örta asr qölyozmasidan miniatyura. Şoh huzuridagi bazmda barbat çalayotgan sozanda tasvirlangan. Borbad va Xusrav Parviz haqidagi rivoyatlar Firdavsiyning “Şohnoma”si va Nizomiy dostonlarida bayon etilgan; bunday miniatyuralar ana şu an’anani aks ettiradi.</figcaption></figure><figure class="davr" style="--r:0.6deg"><img src="img/davr/borbad-miniatyura-2.jpg" alt="Saroy bazmi: barbat va doira" loading="lazy"><figcaption><b>Rasm 2. Saroy bazmi: barbat va doira</b>Miniatyurada boğdagi bazm, barbat va doira çalayotgan sozandalar tasvirlangan. Barbat – Borbad nomi bilan boğlanadigan qadimiy udsimon çolğu.</figcaption></figure><figure class="davr" style="--r:-0.4deg"><img src="img/davr/frizi.svg" alt="Ayritom frizi uslubida" loading="lazy"><figcaption><b>Rasm 3. Ayritom frizi uslubida</b>Termiz yaqinidagi Ayritomdan topilgan friz (I–II asrlar)da akant barglari orasida arfa, ud, nay va noğora çalayotgan sozandalar tasvirlangan. Rasm – friz uslubidagi badiiy talqin.</figcaption></figure><figure class="davr" style="--r:0.9deg"><img src="img/davr/karvon.svg" alt="Buyuk ipak yöli" loading="lazy"><figcaption><b>Rasm 4. Buyuk ipak yöli</b>Ipak yöli orqali nafaqat mollar, balki çolğular, kuylar va musiqaçilar ham Şarqdan Ğarbga, Ğarbdan Şarqqa ötgan.</figcaption></figure><figure class="davr" style="--r:-0.6deg"><img src="img/davr/bazm.svg" alt="Saroy bazmi" loading="lazy"><figcaption><b>Rasm 5. Saroy bazmi</b>Borbad Sosoniylar şohi Xusrav II Parviz saroyida xonanda, sozanda va bastakor sifatida xizmat qilgan.</figcaption></figure></div>
+</section>
+<section class="panel" id="komp">
+  <h2>Ilk örta asrlar musiqa siymosi</h2>
+  <article class="komp">
+          <div><div class="ramka"><div class="portret"><img src="img/borbad.jpg" alt="Borbad (Falahbod)" onerror="this.remove()"><span class="mono">B</span></div></div><div class="lavha">BORBAD (FALAHBOD)</div></div>
+          <div class="komp-info"><h3>Borbad (Falahbod)</h3><div class="yillar">VI asr 80-yillari – VII asr (taxm.)</div>
+          <div class="links"><a class="btn ghost" href="https://uz.wikipedia.org/w/index.php?search=Borbad" target="_blank" rel="noopener">Vikipediya (özbekça)</a><a class="btn ghost" href="https://ru.wikipedia.org/wiki/Барбад" target="_blank" rel="noopener">Википедия (русский)</a><a class="btn ghost" href="https://en.wikipedia.org/wiki/Barbad" target="_blank" rel="noopener">Wikipedia (English)</a><a class="btn yt" href="https://www.youtube.com/results?search_query=Borbad+Barbad+musician" target="_blank" rel="noopener">Hujjatli film va ijrolar</a></div>
+          <h4>Qiziqarli faktlar</h4><ul class='fakt'><li>“Borbad” taxallusi uning barbat çolğusining mohir ijroçisi bölgani bilan boğliq bölişi mumkin.</li><li>Borbad haqidagi rivoyatlar Firdavsiy va Nizomiy asarlarida öz aksini topgan.</li><li>Uning kuy tizimi maqomlar tizimining ilk asoslaridan biri sifatida qaraladi.</li></ul></div>
+          <div class="timeline"><h4>Hayot yöli xronologiyasi</h4><ol><li><span class="yr">VI asr oxiri</span><span>Xurosonning Marv şahrida yaşab, musiqa ilmini şu yerda egalladi.</span></li><li><span class="yr">590–628</span><span>Sosoniylar şohi Xusrav II Parviz saroyida xizmat qildi; şohning eng yaqin nadimlaridan biri böldi.</span></li><li><span class="yr">Ijodi</span><span>Xonanda, sozanda, bastakor, şoir va nazariyotçi edi.</span></li><li><span class="yr">Merosi</span><span>Rivoyatlarga köra, 360 ta kuy (yilning har kuniga bittadan) va 30 ta lahn yaratgan.</span></li></ol></div></article>
+</section>
+<section class="panel" id="asar">
+  <h2>Musiqiy yodgorliklar va tasviriy manbalar</h2>
+  <p class="note">Har bir yodgorlik uçun: xususiyatlari, unda tasvirlangan çolğular va YouTube’dagi hujjatli materiallar.</p>
+  <div class="filtr" id="filtr"><button class="f on" data-f="*">Barçasi</button><button class="f" data-f="Arxeologik yodgorlik">Arxeologik yodgorlik</button><button class="f" data-f="Madaniy aloqa">Madaniy aloqa</button><button class="f" data-f="Musiqiy meros">Musiqiy meros</button><button class="f" data-f="Yozma manba">Yozma manba</button><button class="f" data-f="Çolğu">Çolğu</button></div>
+  <div class="grid" id="grid"><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">1</span><div><h3>Ayritom frizi</h3><div class="asl">Airtam frieze</div></div></div>
+          <div class="chips"><span class="chip">Milodiy I–II asrlar</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>1932-yilda Termiz yaqinidan topilgan buddaviylik ibodatxonasi peştoqidagi oqtoş friz.</li><li>Bir guruh sozandalar – arfa, ud, nay, noğora çaluvçilar tasvirlangan.</li><li>Kuşon davri musiqa madaniyatining qimmatli manbai.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Ayrtom+frizi+Termiz" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">2</span><div><h3>Afrosiyob terrakota haykalçalari</h3><div class="asl">Afrasiyab terracottas</div></div></div>
+          <div class="chips"><span class="chip">Mil. avv. I asr – milodiy III asr</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Arfaçi, udçi, nayçi va noğoraçi sozandalar tasvirlari.</li><li>Gorizontal nayda pardalar soni zamonaviy naydagidek oltita.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Afrosiyob+terrakota+haykalchalari" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">3</span><div><h3>Tuproqqal’a saroyi devoriy rasmlari</h3><div class="asl">Toprak-Kala murals</div></div></div>
+          <div class="chips"><span class="chip">Milodiy III asr</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Xorazm vohasida; burçakli arfa çalayotgan ayol tasviri bor.</li><li>R.Sadokovning “Qadimgi Xorazm musiqa madaniyati” (1970) kitobida örganilgan.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Tuproqqal%27a+Xorazm" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">4</span><div><h3>Qöyqirilganqal’a topilmalari</h3><div class="asl">Koy-Krylgan-Kala</div></div></div>
+          <div class="chips"><span class="chip">Antik davr</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Xorazmdagi yodgorlik; çolğular tasvirlangan haykalçalar topilgan.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Koy+Krylgan+Kala+Khorezm" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">5</span><div><h3>Xolçayon saroyi – ud çalayotgan qiz haykali</h3><div class="asl">Khalchayan sculptures</div></div></div>
+          <div class="chips"><span class="chip">Kuşon davri</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Surxondaryodagi Xolçayon saroyidan topilgan maşhur haykal.</li><li>Qisqa dastali udsimon çolğu.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Xolchayon+haykallari" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">6</span><div><h3>Dalvarzintepa va Fayoztepa topilmalari</h3><div class="asl">Dalverzin Tepe, Fayaz Tepe</div></div></div>
+          <div class="chips"><span class="chip">Kuşon davri</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Termiz atrofidagi Kuşon davri yodgorliklari; musiqiy hayot haqida qöşimça ma’lumotlar.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Dalvarzintepa+Fayoztepa" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">7</span><div><h3>Panjikent devoriy rasmlari</h3><div class="asl">Panjakent murals</div></div></div>
+          <div class="chips"><span class="chip">V–VIII asrlar</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Marosimlar, bazmlar, afsonaviy voqealar; arfa, ud, nay çalayotgan sozandalar.</li><li>Ossuariylarda motam marosimi sahnalari.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Panjakent+murals+Sogdian" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Arxeologik yodgorlik">
+          <div class="asar-top"><span class="raq">8</span><div><h3>Afrosiyob – Varxuman saroyi rasmlari</h3><div class="asl">Afrasiyab: Hall of Ambassadors</div></div></div>
+          <div class="chips"><span class="chip">VII asr</span><span class="chip j">Arxeologik yodgorlik</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Xalqaro elçilarni qabul qiliş marosimi tasvirlangan.</li><li>Samarqandning xalqaro aloqalari haqida muhim manba.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Afrosiyob+devoriy+rasmlari+Varxuman" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Çolğu">
+          <div class="asar-top"><span class="raq">9</span><div><h3>Qisqa dastali ud – Örta Osiyodan tarqalgan çolğu</h3><div class="asl">Short-necked lute</div></div></div>
+          <div class="chips"><span class="chip">Milodiy I asrdan</span><span class="chip j">Çolğu</span></div>
+          <h4>Xususiyatlari</h4><ul><li>L.Pikken, G.Farmer, K.Zaks tadqiqotlarida udsimon çolğuning asl vatani Örta Osiyo ekanligi körsatilgan.</li><li>Xitoy, Hindiston, Afğonistonga turli nomlar bilan tarqalgan.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=barbat+ud+ancient+lute+Central+Asia" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Yozma manba">
+          <div class="asar-top"><span class="raq">10</span><div><h3>Örta Osiyo musiqaçilari Xitoy saroyida</h3><div class="asl">Central Asian musicians in Tang China</div></div></div>
+          <div class="chips"><span class="chip">IV–IX asrlar</span><span class="chip j">Yozma manba</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Xitoy manbalarida Samarqand, Buxoro, Qaşqar va Çoç musiqaçilari haqida ma’lumotlar.</li><li>Imperator saroyida Örta Osiyo musiqasini ijro etuvçi maxsus orkestrlar bölgan.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Sogdian+musicians+Tang+dynasty" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Madaniy aloqa">
+          <div class="asar-top"><span class="raq">11</span><div><h3>Buyuk ipak yöli va musiqiy aloqalar</h3><div class="asl">Silk Road</div></div></div>
+          <div class="chips"><span class="chip">Mil. avv. II asrdan</span><span class="chip j">Madaniy aloqa</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Musiqa çolğulari, kuylar, raqslar va musiqaçilar bir mamlakatdan ikkinçisiga ötgan.</li><li>Ud, arfa va boşqa çolğular Şarqqa va Ğarbga tarqalgan.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Silk+Road+music+documentary" target="_blank" rel="noopener">▶ YouTube</a></div></article><article class="asar" data-janr="Musiqiy meros">
+          <div class="asar-top"><span class="raq">12</span><div><h3>Borbadning 360 kuyi va 30 lahni (rivoyat)</h3><div class="asl">Barbad&#x27;s melodies</div></div></div>
+          <div class="chips"><span class="chip">VI–VII asrlar</span><span class="chip j">Musiqiy meros</span></div>
+          <h4>Xususiyatlari</h4><ul><li>Yilning har kuniga bir kuy – kalendar bilan boğliq kuy tizimi.</li><li>Keyingi maqomlar tizimining ilk asoslaridan biri.</li></ul>
+          <div class="links"><a class="btn yt" href="https://www.youtube.com/results?search_query=Barbad+30+lahn" target="_blank" rel="noopener">▶ YouTube</a></div></article></div>
+  
+</section>
+<section class="panel" id="video">
+  <h2>Video zal</h2>
+  <p class="note">Mavzu böyiça tanlangan video materiallar: töliq ijrolar, hujjatli filmlar va ma’ruzalar. Har bir tugma YouTube’da şu asarning eng yaxşi ijrolarini oçadi.</p>
+  <div class="videolar"><a class="video" href="https://www.youtube.com/results?search_query=Ayrtom+frizi+Termiz+arxeologiya+muzeyi" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/frizi.svg);background-size:cover;background-position:center"><span class="belgi">1</span><span class="play">▶</span><span class="tur">Hujjatli film</span></div><div class="vt"><h3>Ayritom frizi</h3><p>Kuşon davri sozandalari tasviri.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=Afrosiyob+muzeyi+Samarqand" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/karvon.svg);background-size:cover;background-position:center"><span class="belgi">2</span><span class="play">▶</span><span class="tur">Hujjatli film</span></div><div class="vt"><h3>Afrosiyob muzeyi</h3><p>Devoriy rasmlar va terrakotalar.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=Tuproqqal%27a+Xorazm+qadimiy+qal%27a" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/bazm.svg);background-size:cover;background-position:center"><span class="belgi">3</span><span class="play">▶</span><span class="tur">Hujjatli film</span></div><div class="vt"><h3>Tuproqqal’a</h3><p>Xorazm saroyi xarobalari.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=Kushan+Empire+documentary" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/frizi.svg);background-size:cover;background-position:center"><span class="belgi">4</span><span class="play">▶</span><span class="tur">Hujjatli film</span></div><div class="vt"><h3>Kuşon podşoligi</h3><p>Kuşon davri tarixi va madaniyati.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=Silk+Road+Ensemble+music" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/karvon.svg);background-size:cover;background-position:center"><span class="belgi">5</span><span class="play">▶</span><span class="tur">Konsert</span></div><div class="vt"><h3>Buyuk ipak yöli musiqasi</h3><p>Ipak yöli xalqlari musiqasining zamonaviy talqini.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=barbat+instrument+play" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/bazm.svg);background-size:cover;background-position:center"><span class="belgi">6</span><span class="play">▶</span><span class="tur">Çolğu</span></div><div class="vt"><h3>Barbat çolğusi</h3><p>Qadimiy udsimon çolğu sadosi.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=%D0%91%D0%BE%D1%80%D0%B1%D0%B0%D0%B4+%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BD%D1%82" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/frizi.svg);background-size:cover;background-position:center"><span class="belgi">7</span><span class="play">▶</span><span class="tur">Ma’ruza</span></div><div class="vt"><h3>Borbad haqida</h3><p>Borbad haqida ma’lumotlar.</p></div></a><a class="video" href="https://www.youtube.com/results?search_query=Panjakent+ancient+Sogdian+city" target="_blank" rel="noopener"><div class="ekran" style="background-image:linear-gradient(135deg,rgba(20,10,5,.78),rgba(60,20,30,.72)),url(img/davr/karvon.svg);background-size:cover;background-position:center"><span class="belgi">8</span><span class="play">▶</span><span class="tur">Hujjatli film</span></div><div class="vt"><h3>Panjikent</h3><p>Söğd şahri va devoriy rasmlari.</p></div></a></div>
+</section>
+<section class="panel" id="audio">
+  <h2>Nota va MP3 töplami</h2>
+  <p class="note">Mavzudagi barça nota misollari: MP3 yozuvini tinglang, PDF notani yuklab olib çop eting.</p>
+  
+  <div class="audio-list"></div>
+</section>
+<section class="panel" id="tush">
+  <h2>Tayanç tuşunçalar</h2>
+  <p class="note">Kartoçkani bosing – ta’rifi oçiladi.</p>
+  <div class="flips"><button class="flip"><span class="fr">Terrakota</span><span class="bk">pişirilgan loydan yasalgan haykalça yoki buyum.</span></button><button class="flip"><span class="fr">Şarqiy ellinizm</span><span class="bk">yunon va mahalliy Şarq madaniyatlarining qorişuvi natijasida vujudga kelgan madaniyat.</span></button><button class="flip"><span class="fr">Friz</span><span class="bk">bino peştoqidagi bezakli yoki tasvirli tasma.</span></button><button class="flip"><span class="fr">Ayritom frizi</span><span class="bk">Termiz yaqinidan topilgan, sozandalar ansambli tasvirlangan kuşon davri yodgorligi.</span></button><button class="flip"><span class="fr">Barbat</span><span class="bk">qadimiy qisqa dastali udsimon torli çolğu.</span></button><button class="flip"><span class="fr">Ossuariy</span><span class="bk">zarduştiylik marosimiga köra marhum suyaklari saqlangan sopol idiş.</span></button><button class="flip"><span class="fr">Xusravoniy</span><span class="bk">Borbad yaratgan saroy kuylari turkumi.</span></button></div>
+</section>
+<section class="panel" id="test">
+  <h2>Interaktiv test</h2>
+  <div id="quiz"></div>
+  <button class="btn" id="tekshir">Natijani tekşiriş</button> <button class="btn ghost" id="qayta">Qaytadan</button>
+  <div class="natija" id="natija"></div>
+</section>
+<section class="panel" id="top">
+  <h2>Seminar maşğuloti</h2>
+  <div class="card"><p><b>17-seminar maşğuloti. Örta Osiyoning qadimiy musiqa madaniyati. Ilk örta asrlar san’ati</b></p><ol><li>Antik davr Örta Osiyo musiqa madaniyatiga yunon madaniyati qanday ta’sir körsatgan?</li><li>Afrosiyob terrakota haykalçalaridagi çolğularning umumiy xususiyatlari nimalardan iborat?</li><li>Ayritom frizida qanday çolğular tasvirlangan va bu qanday xulosa çiqarişga imkon beradi?</li><li>Udsimon çolğularning kelib çiqişi haqida olimlar qanday fikr bildirganlar?</li><li>Buyuk ipak yöli musiqiy aloqalarda qanday rol öynagan?</li><li>Borbadning hayoti va ijodiy merosi haqida gapirib bering.</li></ol></div>
+  <h3 class="sub">Mustaqil ta’lim topşiriqlari</h3>
+  <div class="card"><ol><li>Afrosiyob, Ayritom, Tuproqqal’a, Panjikent topilmalaridagi çolğu tasvirlarini töplab, ularni hozirgi özbek xalq çolğulari bilan qiyoslovçi jadval tuzing.</li><li>Samarqanddagi Afrosiyob muzeyi yoki Termiz arxeologiya muzeyi eksponatlari haqida virtual sayohat taqdimotini tayyorlang.</li><li>Borbad haqidagi rivoyatlardan biri asosida qisqa esse yozing.</li></ol></div>
+  <h3 class="sub">Adabiyotlar</h3>
+  <div class="card"><ol><li>Oyxöjayeva Ş. Özbek musiqasi tarixi (Qadim zamonlardan XX asrga qadar). Öquv qöllanma. – Toşkent: “Fan ziyosi”, 2021. – 182 b.</li><li>Ganiyeva I. Şarq xalqlari musiqa tarixi. Darslik. – Toşkent: “Fan ziyosi”, 2021. – 180 b.</li><li>Вызго Т.С. Музыкальные инструменты Средней Азии. Исторические очерки. – М.: Музыка, 1980.</li><li>Садоков Р.Л. Музыкальная культура древнего Хорезма. – М.: Наука, 1970.</li><li>Пугаченкова Г.А. Девушка с лютней в скульптуре Халчаяна // Культура античного мира. – М., 1988.</li><li>Pikken L. The origin of the short Lute // The Galpin Society Journal. – 1955. – Vol. 8.</li><li>Taşmatova A.R. Ijroçilik san’ati tarixi. Darslik. – Toşkent: “Musiqa”, 2017. – 304 b.</li></ol></div>
+</section>
+<section class="panel" id="muallif">
+  <h2>Muallif haqida</h2>
+  <div class="card muallif">
+    <div><div class="ramka"><div class="portret"><img src="img/muallif.jpg" alt="Muallif" onerror="this.remove()"><span class="mono">M.E.</span></div></div></div>
+    <div><h3 style="font:700 28px var(--cap);margin:0;color:var(--wine)">Ismoilova Mahbuba Elamonovna</h3>
+    <p>Şahrisabz davlat pedagogika instituti “San’atşunoslik” kafedrasi professori vazifasini bajaruvçi, pedagogika fanlari nomzodi. Mutaxassisligi – akademik vokal, xonanda öqituvçisi.</p>
+    <p>Talabalar va öquvçilarni musiqa san’ati orqali estetik tarbiyalaşga oid 150 dan ziyod ilmiy maqolalar, “Musiqaning elementar nazariyasi” va “Bolalarning musiqiy ta’limi metodikasi” darsliklari, “Xalq qöşiqlari vositasida öquvçilarning ma’naviy-axloqiy fazilatlarini şakllantiriş”, “Vokal öqitiş metodikasi”, “Bayramjonim-bayramjon” öquv qöllanmalarining muallifi.</p>
+    <p>Uşbu “Musiqa tarixi” darsligi va unga ilova qilingan interaktiv işlanmalarni muallif oliy ta’lim muassasalarining musiqa san’ati yönalişi talabalari, ixtisoslaştirilgan musiqa maktablarining öquvçi va öqituvçilari hamda keng jamoatçilik foydalanişi uçun taqdim etmoqda.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <a class="btn ghost" href="mavzu-16.html">← Oldingi mavzu</a>
+  <a class="btn ghost" href="index.html">Barça mavzular</a>
+  <a class="btn ghost" href="mavzu-18.html">Keyingi mavzu →</a>
+</footer>
+<div class="kolofon">❦ Şahrisabz – 2026 ❦</div>
+<div class="lightbox" id="lb"><img alt=""></div>
+<script src="js/abcjs-basic-min.js"></script>
+<script>
+const TEST=[{"q": "Afrosiyob terrakota haykalçalarining aksariyati qaysi davrga mansub?", "o": ["miloddan avvalgi VI–V asrlar", "miloddan avvalgi I asr – milodiy III asr", "VII–VIII asrlar", "IX–X asrlar"], "a": 1}, {"q": "Ayritom frizi qaçon topilgan?", "o": ["1912-yilda", "1932-yilda", "1960-yilda", "1985-yilda"], "a": 1}, {"q": "Ayritom frizida qaysi çolğu tasvirlanmagan?", "o": ["arfa", "udsimon çolğu", "qöş nay", "ğijjak"], "a": 3}, {"q": "Kuşon podşoligining eng maşhur hukmdori kim?", "o": ["Kujula Kadfiz", "Kanişka", "Xusrav Parviz", "Varxuman"], "a": 1}, {"q": "Qadimiy “pipa” atamasi qaysi sözning xitoyça talaffuzi deb hisoblanadi?", "o": ["tanbur", "barbat", "çang", "rubob"], "a": 1}, {"q": "Borbad qaysi şoh saroyida xizmat qilgan?", "o": ["Kanişka", "Ismoil Somoniy", "Xusrav II Parviz", "Amir Temur"], "a": 2}, {"q": "Manbalarga köra Borbad neçta kuy yaratgan?", "o": ["30", "120", "360", "1000"], "a": 2}, {"q": "Ayritom frizi qaçon topilgan?", "o": ["1910", "1932", "1957", "1970"], "a": 1}, {"q": "Borbad qaysi şoh saroyida xizmat qilgan?", "o": ["Kanişka", "Xusrav II Parviz", "Ismoil Somoniy", "Varxuman"], "a": 1}, {"q": "Rivoyatlarga köra Borbad neçta kuy yaratgan?", "o": ["12", "30", "360", "1000"], "a": 2}, {"q": "Tuproqqal’a saroyi devoriy rasmida qaysi çolğu çalayotgan ayol tasvirlangan?", "o": ["ud", "burçakli arfa", "nay", "doira"], "a": 1}];
+document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('section.panel').forEach(s=>s.classList.toggle('on',s.id===b.dataset.p));
+  stopAll(); window.scrollTo({top:0,behavior:'smooth'});
+});
+document.querySelectorAll('#filtr .f').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('#filtr .f').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('#grid .asar').forEach(c=>c.style.display=(b.dataset.f==='*'||c.dataset.janr===b.dataset.f)?'':'none');
+});
+document.querySelectorAll('.flip').forEach(f=>f.onclick=()=>f.classList.toggle('on'));
+const lb=document.getElementById('lb');
+document.querySelectorAll('figure.davr img').forEach(i=>i.onclick=()=>{lb.querySelector('img').src=i.src;lb.classList.add('on')});
+lb.onclick=()=>lb.classList.remove('on');
+/* Nota ko'rish */
+document.querySelectorAll('.nota-btn').forEach(b=>b.onclick=()=>{
+  const id=b.dataset.abc.replace('abc',''), box=document.getElementById('box'+id);
+  box.hidden=!box.hidden; b.closest('.asar').classList.toggle('wide',!box.hidden); if(box.dataset.done||box.hidden) return; box.dataset.done=1;
+  try{ABCJS.renderAbc('paper'+id,document.getElementById(b.dataset.abc).textContent,{responsive:'resize',staffwidth:700,wrap:{minSpacing:1.6,maxSpacing:2.4,preferredMeasuresPerLine:4}});}
+  catch(e){document.getElementById('paper'+id).textContent='Notani çizib bo\’lmadi. PDF nusxasini oçing.';}
+});
+/* MP3 pleyer: Play / Stop */
+const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+const players=[];
+function stopAll(except){players.forEach(p=>{if(p!==except){p.a.pause();p.a.currentTime=0;p.play.textContent='▶';}})}
+document.querySelectorAll('.pleyer').forEach(el=>{
+  const a=new Audio(el.dataset.src); a.preload='metadata';
+  const p={a,play:el.querySelector('.play'),stop:el.querySelector('.stop'),bar:el.querySelector('.yol i'),t:el.querySelector('.vaqt')};
+  players.push(p);
+  const upd=()=>{p.bar.style.width=(a.duration?100*a.currentTime/a.duration:0)+'%';p.t.textContent=fmt(a.currentTime)+' / '+fmt(a.duration)};
+  a.addEventListener('timeupdate',upd);a.addEventListener('loadedmetadata',upd);
+  a.addEventListener('ended',()=>{p.play.textContent='▶';a.currentTime=0;upd()});
+  p.play.onclick=()=>{if(a.paused){stopAll(p);a.play();p.play.textContent='❚❚'}else{a.pause();p.play.textContent='▶'}};
+  p.stop.onclick=()=>{a.pause();a.currentTime=0;p.play.textContent='▶';upd()};
+  el.querySelector('.yol').onclick=e=>{const r=e.currentTarget.getBoundingClientRect();if(a.duration)a.currentTime=a.duration*(e.clientX-r.left)/r.width};
+});
+function quiz(){
+  const q=document.getElementById('quiz');q.innerHTML='';document.getElementById('natija').textContent='';
+  TEST.forEach((t,i)=>{const d=document.createElement('div');d.className='q';
+    d.innerHTML='<p>'+(i+1)+'. '+t.q+'</p>'+t.o.map((o,j)=>'<label><input type="radio" name="q'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+') '+o+'</label>').join('');q.appendChild(d);});
+}
+quiz();
+document.getElementById('qayta').onclick=quiz;
+document.getElementById('tekshir').onclick=()=>{let s=0;
+  TEST.forEach((t,i)=>{const ls=document.querySelectorAll('[name=q'+i+']');ls.forEach((r,j)=>{const l=r.parentElement;l.classList.remove('ok','no');
+    if(j===t.a)l.classList.add('ok');else if(r.checked)l.classList.add('no');});
+    const c=document.querySelector('[name=q'+i+']:checked');if(c&&+c.value===t.a)s++;});
+  document.getElementById('natija').textContent='Natija: '+s+' / '+TEST.length+' ('+Math.round(100*s/TEST.length)+'%)';};
+</script>
+</body>
+</html>
